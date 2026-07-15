@@ -25,15 +25,15 @@ Frontend Developer | Software Engineering Student | UI/UX Designer
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL">
+<a href="http://www.linkedin.com/in/fayad-faizal">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://fayadfaizal.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto: fayadfaizal123@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 
@@ -52,33 +52,30 @@ Frontend Developer | Software Engineering Student | UI/UX Designer
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,python,django,php" />
+<img src="https://skillicons.dev/icons?i=nodejs,python,java" />
 </p>
 
 ### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,firebase" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" />
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vite,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vite" />
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-### 🚗 Vehicle Booking System
-Modern full-stack booking platform with authentication, payments and admin dashboard.
-
 ---
 
 ### 🛒 HubShoe E-Commerce
 
-Responsive online shopping platform built using React, TypeScript and Supabase.
+Responsive online shopping platform built using HTML, CSS, JavaScript and Supabase.
 
 ---
 
@@ -128,8 +125,6 @@ Mobile application designed in Figma with modern user experience.
 - TypeScript
 - Redux Toolkit
 - REST APIs
-- CI/CD
-- Docker
 - PostgreSQL
 
 ---
