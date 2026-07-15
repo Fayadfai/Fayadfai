@@ -46,7 +46,7 @@ Frontend Developer | Software Engineering Student | UI/UX Designer
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,flutter" />
 </p>
 
 ### Backend
